@@ -2,7 +2,6 @@
 
 // Import Statements
 import Link from "next/link";
-import Image from "next/image";
 import {
     Facebook,
     Instagram,
@@ -10,16 +9,27 @@ import {
     MapPin,
     Calendar,
     Clock,
+    Phone,
 } from "lucide-react";
 
 export default function Footer() {
     return (
-        <footer
-            className="bg-kwontum-darkRed text-white py-10 grid grid-cols-1 md:grid-cols-4 gap-8 px-8"
-            style={{ fontFamily: '"Inter", serif' }}
-        >
+        <footer className="bg-kwontum-darkRed text-white py-10 grid grid-cols-1 md:grid-cols-4 gap-8 px-8 font-nanum">
             {/* KBH LOGO AND NAME SECTION */}
-            <div className="flex flex-col items-center">
+            <div className="flex flex-col justify-center text-center">
+                <h2 className="text-2xl font-bold font-dolceVita">
+                    What are you waiting for?
+                </h2>
+                <p className="text-center">
+                    Join us today and start your journey!
+                </p>
+                {/* <Image
+                    src="/img/logo.png"
+                    alt="KBH Logo"
+                    width={300}
+                    height={125}
+                    className="object-contain"
+                />
                 <Image
                     src="/img/logo-no-text.png"
                     alt="Kwontum Taekwondo Logo"
@@ -27,65 +37,17 @@ export default function Footer() {
                     height={125}
                     className="object-contain"
                 />
-                <h2 className="text-2xl font-bold font-dolceVita">
-                    {" "}
-                    Kwontum Taekwondo{" "}
+                <h2 className="text-2xl font-bold text-black font-dolceVita">
+                    Kwontum Taekwondo
                 </h2>
-                <p className="text-xs text-center text-gray-200">
+                <p className="text-xs text-center text-gray shadow-sm">
                     DRIVEN BY FUNDAMENTALS, DEFINED BY EXCELLENCE
-                </p>
-            </div>
-
-            <div className="flex flex-col justify-between gap-4">
-                <div className="grid gap-2">
-                    <h3 className="text-lg font-semibold">SINGAPORE</h3>
-                    <div className="flex items-start gap-2 text-sm">
-                        <Mail size={16} className="flex-shrink-0" />
-                        <a
-                            href="mailto:Hello@kwontum.com.sg"
-                            className="hover:underline"
-                        >
-                            Hello@kwontum.com.sg
-                        </a>
-                    </div>
-                    <div className="flex items-start gap-2 text-sm">
-                        <MapPin size={16} className="flex-shrink-0" />
-                        <p className="text-sm">
-                            6 Tebing Ln, #01-02A, Singapore 828835
-                        </p>
-                    </div>
-                </div>
-
-                <div className="grid gap-2">
-                    <h3 className="text-lg font-semibold">HOURS</h3>
-                    <div className="flex gap-8">
-                        <div className="flex flex-col">
-                            <div className="flex items-center gap-2 text-sm">
-                                <Calendar size={16} className="flex-shrink-0" />
-                                <p className="text-sm"> Tuesday - Friday </p>
-                            </div>
-                            <div className="flex items-center gap-2 text-sm">
-                                <Clock size={16} className="flex-shrink-0" />
-                                <p className="text-sm"> 1600 - 1100 </p>
-                            </div>
-                        </div>
-                        <div className="flex flex-col">
-                            <div className="flex items-center gap-2 text-sm">
-                                <Calendar size={16} className="flex-shrink-0" />
-                                <p className="text-sm"> Saturday - Sunday </p>
-                            </div>
-                            <div className="flex items-center gap-2 text-sm">
-                                <Clock size={16} className="flex-shrink-0" />
-                                <p className="text-sm"> 0930 - 1730 </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                </p> */}
             </div>
 
             {/* MAP SECTION */}
             <div className="flex flex-col gap-2">
-                <h3 className="text-lg font-semibold">
+                <h3 className="text-lg font-semibold font-dolceVita">
                     LOCATE US ON GOOGLE MAPS
                 </h3>
                 <iframe
@@ -101,9 +63,66 @@ export default function Footer() {
                 />
             </div>
 
+            <div className="flex flex-col justify-between gap-4">
+                <div className="grid gap-2">
+                    <h3 className="text-lg font-semibold font-dolceVita">
+                        SINGAPORE
+                    </h3>
+                    <div className="flex items-start gap-2 text-sm">
+                        <Mail size={16} className="flex-shrink-0" />
+                        <a
+                            href="mailto:hello@kwontum.com.sg"
+                            className="hover:underline"
+                        >
+                            hello@kwontum.com.sg
+                        </a>
+                    </div>
+                    <div className="flex items-start gap-2 text-sm">
+                        <MapPin size={16} className="flex-shrink-0" />
+                        <p className="text-sm">
+                            6 Tebing Ln, #01-02A, Singapore 828835
+                        </p>
+                    </div>
+                    <div className="flex items-start gap-2 text-sm">
+                        <Phone size={16} className="flex-shrink-0" />
+                        <p className="text-sm">+65 8467 4113 (WhatsApp Only)</p>
+                    </div>
+                </div>
+
+                <div className="grid gap-2">
+                    <h3 className="text-lg font-semibold font-dolceVita">
+                        HOURS
+                    </h3>
+                    <div className="flex gap-8">
+                        <div className="flex flex-col">
+                            <div className="flex items-center gap-2 text-sm">
+                                <Calendar size={16} className="flex-shrink-0" />
+                                <p className="text-sm"> Tuesday - Friday </p>
+                            </div>
+                            <div className="flex items-center gap-2 text-sm">
+                                <Clock size={16} className="flex-shrink-0" />
+                                <p className="text-sm"> 1530 - 2130 </p>
+                            </div>
+                        </div>
+                        <div className="flex flex-col">
+                            <div className="flex items-center gap-2 text-sm">
+                                <Calendar size={16} className="flex-shrink-0" />
+                                <p className="text-sm"> Saturday - Sunday </p>
+                            </div>
+                            <div className="flex items-center gap-2 text-sm">
+                                <Clock size={16} className="flex-shrink-0" />
+                                <p className="text-sm"> 0930 - 1830 </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             {/* FOLLOW US SECTION */}
             <div className="flex flex-col gap-2">
-                <h3 className="text-lg font-semibold">FOLLOW US</h3>
+                <h3 className="text-lg font-semibold font-dolceVita">
+                    FOLLOW US
+                </h3>
                 <div className="flex gap-5">
                     <Link
                         href="https://www.facebook.com/teamkwontum/"
@@ -121,7 +140,7 @@ export default function Footer() {
                     </Link>
                 </div>
             </div>
-            {/* <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            {/* <div className="flex px-4 sm:px-6 lg:px-8 text-center">
                 <p>&copy; 2025 Kwontum Taekwondo. All rights reserved.</p>
             </div> */}
         </footer>
